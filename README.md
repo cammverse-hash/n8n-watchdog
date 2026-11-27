@@ -67,3 +67,7 @@ A sample "lead sync" workflow was run with 3 items, then with 0 items. A second 
 ## Licence
 
 MIT. Use it, change it, and use it in client work.
+
+## Client handover kit (paid, early access)
+
+Building n8n workflows for clients? The Client-Ready n8n Watchdog Kit adds a weekly client health report, a handover checklist, an incident template and an outside-n8n alarm setup. Early access $19, delivered by 13 Dec 2026, full refund if not delivered: https://clearfernstudio.gumroad.com/l/n8n-watchdog
